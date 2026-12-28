@@ -210,13 +210,7 @@ by_strategy
 `data_dictionary.csv` contains:
 - `table_name`, `column_name`, `dtype`, `description`, `allowed_values`
 
-**Important:** `table_name` may use logical names (e.g., `rag_qa_eval_runs`, `rag_qa_scenarios`) even though the actual filenames are:
-- `rag_qa_eval_runs.csv`
-- `rag_qa_scenarios.csv`
-
-If you want strict 1:1 naming:
-- either rename the CSV files to match the dictionary, **or**
-- update `table_name` values inside `data_dictionary.csv` to match your filenames.
+Each `table_name` is the matching file in `data/` without the `.csv` extension.
 
 ---
 
